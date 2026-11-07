@@ -1,10 +1,11 @@
 # Working together
 
-Team: Sabid, Adel, and Wazeeh. Project name, idea, feature scope, and individual implementation roles are pending team context.
+Team: Sabid, Adel, and Wazeeh. We are building a shared room-design experience with desktop designer and VR resident roles. The final name is undecided. See the README and milestone issue for the current scope.
 
 ## Shared workspace
 
 - Code and files: this repository.
+- Task board: [Team board](https://github.com/users/sabidmahmud01/projects/5).
 - Tasks and blockers: [GitHub Issues](https://github.com/sabidmahmud01/immersion-studio-hackathon-2026/issues).
 - Tool setup: [team onboarding checklist](https://github.com/sabidmahmud01/immersion-studio-hackathon-2026/issues/1).
 - Quick coordination: the existing team group chat. Record decisions that affect implementation in the related issue.
@@ -14,11 +15,11 @@ Team: Sabid, Adel, and Wazeeh. Project name, idea, feature scope, and individual
 1. Accept your GitHub invitation and clone this repository.
 2. Install Unity Editor **6000.6.8f1** and confirm your license in Unity Hub.
 3. Confirm your setup in the onboarding issue.
-4. Wait for the agreed project brief before creating the Unity project. One teammate will create it once and commit it; everyone else will use that shared copy.
+4. Add the cloned repository folder to Unity Hub and open the shared project. Do not create a separate project. Follow the README for the starting scene.
 
 ## Tasks
 
-Create one issue per concrete task. Include its outcome, one owner, and how we will verify completion. Use this lightweight status convention until a visual board is needed:
+Create one issue per concrete task. Include its outcome, one owner, and how we will verify completion. Use the shared board:
 
 - To do: open and not started.
 - In progress: the owner comments that work has started and links their branch.
@@ -40,7 +41,7 @@ If blocked, explain the blocker and who or what is needed in the issue, then ale
 - Keep the same exact Editor version across the team; discuss upgrades first.
 - Commit Assets, Packages, ProjectSettings, and the corresponding .meta files.
 - Keep generated files excluded using the repository's Unity .gitignore.
-- When the project is initialized, verify Visible Meta Files and Force Text serialization.
+- Keep Visible Meta Files and Force Text serialization enabled.
 - Coordinate before editing the same scene or prefab. Agree on ownership for shared files.
 - Discuss large binary assets before adding them; configure Git LFS if needed.
 
