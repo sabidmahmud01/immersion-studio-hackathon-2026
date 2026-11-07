@@ -8,4 +8,6 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/VRRoom.unity
     guid: a93e04e6df548494fa43ea116d120277
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: d35c086129e934c3da566ee2127e19ee, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 0a4648f2eb3c54853999567b0459aa2a, type: 2}
