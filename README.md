@@ -9,7 +9,7 @@ Current scope: a **single-user PC VR foundation**. Multiplayer, resident roles, 
 ## Open this version
 
 1. Use Unity **6000.6.8f1**, the same exact version for everyone.
-2. In GitHub Desktop, fetch and switch to **baseline/wimhome-quest-pc**. The old prototype remains on `feature/room-interaction`; `main` is unchanged until review.
+2. In GitHub Desktop, fetch, switch to **main**, and pull. The old prototype remains on `feature/room-interaction`.
 3. Add your clone to Unity Hub and open it. Allow packages and assets to import.
 4. Open **Assets/Scenes/BaselineRoom.unity**. Do not use the asset pack's demonstration scenes as the application scene.
 
@@ -42,7 +42,7 @@ The original controller input bindings are retained. The current toolkit still p
 | Left trigger + left stick left/right | Switch the miniature room |
 | X | Show/hide the furniture catalogue; grab from it to add furniture |
 
-First hardware check: point at one chair, hold grip, move it, rotate it, release, and confirm its miniature counterpart matches. Then try an invalid placement and add one catalogue item. Physical tracking, button mappings, comfort, and performance still require this headset test.
+First hardware check: point at one chair, hold grip, move it, rotate it, release, and confirm its miniature counterpart matches. Then try an invalid placement and add one catalogue item. On November 7, Sabid confirmed that the scene looked good in a Quest 3S connected by USB Quest Link. This does not replace detailed button-mapping, comfort, or performance checks.
 
 ## Understand the code for the presentation
 
@@ -61,7 +61,7 @@ The Windows x64 development build succeeded. Automated checks passed for scene r
 
 Unity 6.6 also emitted an editor-only `UnityEditor.Search.SearchDatabase` indexing exception in batch Play Mode. The validation report counts this separately from project errors; it is not hidden or treated as a headset pass.
 
-Hardware verification is pending. Without a connected OpenXR headset, Unity may report that OpenXR could not initialize; this does not test VR tracking. The inherited interaction design needs usability testing before the final demo.
+Initial headset viewing was confirmed by Sabid on Quest 3S over USB; exhaustive hardware verification is pending. Without a connected OpenXR headset, Unity may report that OpenXR could not initialize; this does not test VR tracking. The inherited interaction design needs usability testing before the final demo.
 
 Local Windows builds go to `Builds/Windows/RoomBaseline.exe` and are excluded from Git. Editor validation utilities are under `Assets/Editor`.
 
@@ -70,4 +70,9 @@ Local Windows builds go to `Builds/Windows/RoomBaseline.exe` and are excluded fr
 Coordinate ownership before editing BaselineRoom; Unity scene conflicts are difficult to merge. Work on separate branches and keep `.meta` files with every asset. See CONTRIBUTING.md.
 
 See **THIRD_PARTY.md** and **UPSTREAM_README.md** for source and asset credits. Keep the repository private. Each teammate should acquire the free Dollhouse asset through their own Unity account before independently using the pack.
+
+
+## Learn and plan the next session
+
+Read [STUDY_GUIDE.md](STUDY_GUIDE.md) for the code walkthrough, proposed study split, and three candidate shared interactions. These ideas are not implemented yet.
 
