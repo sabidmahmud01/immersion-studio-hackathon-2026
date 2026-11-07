@@ -1,6 +1,6 @@
 # Working together
 
-Team: Sabid, Adel, and Wazeeh. We are building a shared room-design experience with desktop designer and VR resident roles. The final name is undecided. See the README and milestone issue for the current scope.
+Team: Sabid, Adel, and Wazeeh. We are building a shared room-design experience with desktop designer and VR resident roles. The final name is undecided. Current work is limited to the WIMHome-based PC VR baseline; shared networking comes later. See the README for the current scope.
 
 ## Shared workspace
 
@@ -31,7 +31,7 @@ If blocked, explain the blocker and who or what is needed in the issue, then ale
 ## Changes
 
 - Keep main usable. Work in short branches such as feature/adel-object-selection or fix/sabid-camera-input.
-- Pull the latest main before starting new work.
+- Pull the latest main and create a new branch before starting work. The WIMHome baseline is the team starting point.
 - Open a pull request with a short explanation and what you checked.
 - Ask a teammate to review before merging. These are team conventions, not enforced branch protections.
 - Commit throughout the event. Avoid large last-minute uploads.
@@ -50,3 +50,5 @@ If blocked, explain the blocker and who or what is needed in the issue, then ale
 Deadline from the organizer's announcement: Monday, November 9, 2026, at noon. Confirm the organizer's timezone.
 
 Deliver a 3–5 minute demo video and repository link, including a short explanation by team members of a key code section. Everyone must understand their contributions. Verify reviewer access before submission; do not change repository visibility without a team decision.
+
+
