@@ -15,6 +15,13 @@ Current scope: a **single-user PC VR foundation**. Multiplayer, resident roles, 
 
 For Sabid, the separate local working copy is the `wimhome-baseline` folder beside the original repository. It contains Assets, Packages, and ProjectSettings and is the Unity project to open.
 
+## Additional furnished scenes
+
+- **Assets/Scenes/DollhouseFamily.unity**: the larger Family layout, with nine areas, 59 movable items, and bright neutral daylight. Open it through **Team > Dollhouse Family > Open and frame**. See [DOLLHOUSE_FAMILY.md](DOLLHOUSE_FAMILY.md) for controls and validation details.
+- **Assets/Scenes/DollhouseApartment.unity**: the Compact apartment adaptation, with 30 movable items in its main layout. See [DOLLHOUSE_APARTMENT.md](DOLLHOUSE_APARTMENT.md).
+
+Both scenes retain the inherited miniature, catalogue and furniture interactions. Doors are static. The original BaselineRoom scene remains the default build scene; multiplayer and new locomotion are still unimplemented.
+
 ## Quest 2 connected to Windows
 
 1. Install/open the Meta Quest Link PC app and connect the headset with a suitable Link cable.
